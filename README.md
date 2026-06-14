@@ -1,3 +1,3 @@
 # haripriya_easy
-my first repo
+My first repository.
 Auther - Haripriya
