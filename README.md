@@ -1,1 +1,61 @@
+# hey there, i'm Haripriya✨
 
+welcome to my little corner of github! i'm a beginner just trying to figure out how to center a div and make cool stuff on the internet without breaking everything. 
+
+tbh, half the time I don't know what I'm doing, but we're learning and vibing along the way. 🚀
+
+---
+
+### About me :
+
+hello everyone , I am Haripriya , 19 years old whose hometown is Bihar and currently studying in Rajasthan
+
+- 🌱 **currently:** a college freshman pursuing Mechatronics as domain
+- 💻 **latest obsession:** learning agentic ai and drone enginnering
+- 🐛 **my toxic trait:** thinking I can fix a bug in 5 minutes and then spending 3 hours on it
+
+---
+
+### 🛠️ my survival kit (stuff i'm learning):
+
+<p>
+  <!-- Mechatronics, AI & Robotics -->
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/AutoCAD-0696D7?style=for-the-badge&logo=autodesk&logoColor=white" />
+</p>
+<p>
+  <!-- Web & Basics -->
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+</p>
+
+*(still a work in progress, but we're getting there)*
+
+---
+
+###  let's be mutuals:
+
+if you wanna chat about code, need a study buddy, or just want to team up for robotics :
+
+<p align="left">
+  <a href="mailto:Haripriyagaya@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://instagram.com/haripriya_lumi" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://discordapp.com/users/haripriya_core" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+  <a href="https://linkedin.com/in/[Hari priya]" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
+---
+<p align="center">
+  <i>"it's not a bug, it's an unexpected feature" 💅</i>
+</p>
