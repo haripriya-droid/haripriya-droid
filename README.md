@@ -18,37 +18,40 @@ hello everyone , I am Haripriya , 19 years old whose hometown is Bihar and curre
 ### 🛠️ my survival kit (stuff i'm learning):
 
 
-### 💻 Programming Languages
-<p>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+
+<!-- Programming Languages -->
+<h3>💻 Programming Languages</h3>
+<p align="left">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="45" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="45" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="45" />
 </p>
 
-### 🤖 Robotics & Embedded Systems
-<p>
-<img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" />
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+<!-- Robotics & Embedded Systems -->
+<h3>🤖 Robotics & Embedded Systems</h3>
+<p align="left">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ros/ros-original.svg" width="45" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" width="45" />
 </p>
 
-### 🛠️ CAD & Design
-<p>
-<img src="https://img.shields.io/badge/Fusion_360-FF6D00?style=for-the-badge&logo=autodesk&logoColor=white" />
-<img src="https://img.shields.io/badge/AutoCAD-E51937?style=for-the-badge&logo=autodesk&logoColor=white" />
+<!-- CAD & Engineering Design -->
+<h3>🛠️ CAD & Engineering Design</h3>
+<p align="left">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/autocad/autocad-original.svg" width="45" />
 </p>
 
-### 🐧 Operating Systems
-<p>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+<!-- Operating Systems -->
+<h3>🐧 Operating Systems</h3>
+<p align="left">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="45" />
 </p>
 
-### 🖥️ Simulation & Robotics Tools
-<p>
-<img src="https://img.shields.io/badge/Gazebo-8D5A9E?style=for-the-badge&logo=gazebo&logoColor=white" />
-<img src="https://img.shields.io/badge/MuJoCo-00599C?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/ArduPilot_SITL-212121?style=for-the-badge&logo=ardupilot&logoColor=white" />
-<img src="https://img.shields.io/badge/CoppeliaSim-00A6A6?style=for-the-badge&logoColor=white" />
+<!-- Simulation & Robotics Tools -->
+<h3>🖥️ Simulation & Robotics Tools</h3>
+<p align="left">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gazebo/gazebo-original.svg" width="45" />
 </p>
+
 
 
 
