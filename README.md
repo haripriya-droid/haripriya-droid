@@ -58,7 +58,7 @@ hello everyone , I am Haripriya , 19 years old whose hometown is Bihar and curre
 &nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/google-deepmind/mujoco/main/banner.png" height="45" alt="MuJoCo" title="MuJoCo" />
 &nbsp;&nbsp;
-<img src="https://github.com/ArduPilot.png" width="45" alt="ArduPilot" title="ArduPilot" />
+<img src="https://ardupilot.org/dev/_static/ardupilot_logo.png" height="45" alt="ArduPilot" title="ArduPilot" />
 &nbsp;&nbsp;
 <img src="https://github.com/CoppeliaRobotics.png" width="45" alt="CoppeliaSim" title="CoppeliaSim" />
 </p>
