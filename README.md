@@ -10,8 +10,7 @@ tbh, half the time I don't know what I'm doing, but we're learning and vibing al
 
 hello everyone , I am Haripriya , 19 years old whose hometown is Bihar and currently studying in Rajasthan
 
-- 🌱 **currently:** a college freshman pursuing Mechatronics as domain
-- 💻 **latest obsession:** learning agentic ai and drone enginnering
+- 🌱 **currently:** a college student pursuing Mechatronics as domain
 - 🐛 **my toxic trait:** thinking I can fix a bug in 5 minutes and then spending 3 hours on it
 
 ---
@@ -26,7 +25,7 @@ hello everyone , I am Haripriya , 19 years old whose hometown is Bihar and curre
   <img src="https://img.shields.io/badge/AutoCAD-0696D7?style=for-the-badge&logo=autodesk&logoColor=white" />
   <img src="https://img.shields.io/badge/Fusion_360-FF6D00?style=for-the-badge&logo=autodesk&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-
+  <img src="https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white" />
 
 </p>
 <p>
