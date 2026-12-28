@@ -23,7 +23,9 @@ hello everyone , I am Haripriya , 19 years old whose hometown is Bihar and curre
 <h3>💻 Programming Languages</h3>
 <p align="left">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="45" />
+&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="45" />
+&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="45" />
 </p>
 
@@ -31,13 +33,16 @@ hello everyone , I am Haripriya , 19 years old whose hometown is Bihar and curre
 <h3>🤖 Robotics & Embedded Systems</h3>
 <p align="left">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ros/ros-original.svg" width="45" />
+&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" width="45" />
 </p>
 
 <!-- CAD & Engineering Design -->
 <h3>🛠️ CAD & Engineering Design</h3>
 <p align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/autocad/autocad-original.svg" width="45" />
+<img src="https://img.icons8.com/color/96/autocad.png" width="45" alt="AutoCAD" title="AutoCAD" />
+&nbsp;&nbsp;
+<img src="https://dashboardicons.com/pb/api/files/community_gallery/h9cnxg77ypflh0m/fusion360_uqv9d5xqhs.png" width="45" alt="Fusion 360" title="Fusion 360" />
 </p>
 
 <!-- Operating Systems -->
@@ -50,6 +55,12 @@ hello everyone , I am Haripriya , 19 years old whose hometown is Bihar and curre
 <h3>🖥️ Simulation & Robotics Tools</h3>
 <p align="left">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gazebo/gazebo-original.svg" width="45" />
+&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/google-deepmind/mujoco/main/banner.png" height="45" alt="MuJoCo" title="MuJoCo" />
+&nbsp;&nbsp;
+<img src="https://github.com/ArduPilot.png" width="45" alt="ArduPilot" title="ArduPilot" />
+&nbsp;&nbsp;
+<img src="https://github.com/CoppeliaRobotics.png" width="45" alt="CoppeliaSim" title="CoppeliaSim" />
 </p>
 
 
