@@ -42,7 +42,6 @@ hello everyone , I am Haripriya , 19 years old whose hometown is Bihar and curre
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 </p>
 
-
 ### 🖥️ Simulation & Robotics Tools
 <p>
 <img src="https://img.shields.io/badge/Gazebo-8D5A9E?style=for-the-badge&logo=gazebo&logoColor=white" />
@@ -50,6 +49,7 @@ hello everyone , I am Haripriya , 19 years old whose hometown is Bihar and curre
 <img src="https://img.shields.io/badge/ArduPilot_SITL-212121?style=for-the-badge&logo=ardupilot&logoColor=white" />
 <img src="https://img.shields.io/badge/CoppeliaSim-00A6A6?style=for-the-badge&logoColor=white" />
 </p>
+
 
 
 *(still a work in progress, but we're getting there)*
