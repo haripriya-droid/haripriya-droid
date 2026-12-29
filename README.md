@@ -15,7 +15,7 @@ hello everyone, I am Haripriya, 19 years old, whose hometown is Bihar and curren
 <img src="https://skillicons.dev/icons?i=ros,arduino,opencv" alt="ROS, Arduino, OpenCV" />
 
 #### 🛠️ CAD & Engineering Design
-<p><img src="https://skillicons.dev/icons?i=autocad" height="45" alt="AutoCAD" /> <img src="https://github.com/AutodeskFusion360.png" height="45" alt="Fusion 360" /></p>
+<p><img src="https://img.icons8.com/color/96/autocad.png" height="45" alt="AutoCAD" /> <img src="https://github.com/AutodeskFusion360.png" height="45" alt="Fusion 360" /></p>
 
 #### 🐧 Operating Systems & Tools
 <img src="https://skillicons.dev/icons?i=linux,ubuntu,git,github,vscode" alt="Linux, Ubuntu, Git, GitHub, VS Code" />
