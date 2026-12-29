@@ -15,17 +15,14 @@ hello everyone, I am Haripriya, 19 years old, whose hometown is Bihar and curren
 <img src="https://skillicons.dev/icons?i=ros,arduino,opencv" alt="ROS, Arduino, OpenCV" />
 
 #### 🛠️ CAD & Engineering Design
-<img src="https://skillicons.dev/icons?i=autocad" height="48" alt="AutoCAD" />
-<img src="https://github.com/AutodeskFusion360.png" height="48" alt="Fusion 360" />
+<p><img src="https://skillicons.dev/icons?i=autocad" height="45" alt="AutoCAD" /> <img src="https://github.com/AutodeskFusion360.png" height="45" alt="Fusion 360" /></p>
 
 #### 🐧 Operating Systems & Tools
 <img src="https://skillicons.dev/icons?i=linux,ubuntu,git,github,vscode" alt="Linux, Ubuntu, Git, GitHub, VS Code" />
 
 #### 🖥️ Simulation & Robotics Tools
-<img src="https://github.com/gazebosim.png" height="48" alt="Gazebo" />
-<img src="https://github.com/google-deepmind.png" height="48" alt="MuJoCo" />
-<img src="https://github.com/ArduPilot.png" height="48" alt="ArduPilot" />
-<img src="https://github.com/CoppeliaRobotics.png" height="48" alt="CoppeliaSim" />
+<p><img src="https://github.com/gazebosim.png" height="45" alt="Gazebo" /> <img src="https://raw.githubusercontent.com/google-deepmind/mujoco/main/banner.png" height="45" alt="MuJoCo" /> <img src="https://raw.githubusercontent.com/ArduPilot/ardupilot_wiki/master/images/ardupilot_logo.png" height="45" alt="ArduPilot" /> <img src="https://github.com/CoppeliaRobotics.png" height="45" alt="CoppeliaSim" /></p>
+
 
 *(still a work in progress, but we're getting there)*
 
